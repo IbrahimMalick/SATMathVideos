@@ -443,6 +443,24 @@ class ValueRow(VGroup):
         """Where position ``index`` is on screen, whatever is in it."""
         return self.left + index * (self.cell_width + self.cell_gap)
 
+    def indices(self, start=1, size=None, color=GREY, buff=GAP_SM * 0.8):
+        """Position numbers under the cells.
+
+        An array figure without them cannot show the thing the syllabus
+        marks -- whether the first index is 0 or 1 -- and a chapter that
+        says "do not assume the index range" should not be drawing a row
+        that leaves it to be assumed.
+        """
+        from brand import MARGIN_SIZE, mono
+        size = MARGIN_SIZE if size is None else size
+        numbers = VGroup()
+        for position in range(len(self.cells)):
+            number = mono(str(start + position), size, color)
+            number.next_to(self.cells[position], DOWN, buff=buff)
+            numbers.add(number)
+        self.index_labels = numbers
+        return numbers
+
     def point_to(self, index):
         return self.pointer.animate.move_to(
             [self.at(index), self.pointer.get_center()[1], 0])

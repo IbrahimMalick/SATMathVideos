@@ -1,0 +1,1066 @@
+{
+  "scene": "cs.programming",
+  "duration": 1017.992,
+  "beats": [
+    {
+      "name": "open",
+      "start": 0.0,
+      "end": 9.52
+    },
+    {
+      "name": "move_from",
+      "start": 9.52,
+      "end": 14.36
+    },
+    {
+      "name": "we_work",
+      "start": 14.36,
+      "end": 19.98
+    },
+    {
+      "name": "more_topics",
+      "start": 19.98,
+      "end": 26.56
+    },
+    {
+      "name": "not_memorize",
+      "start": 26.56,
+      "end": 29.76
+    },
+    {
+      "name": "understand",
+      "start": 29.76,
+      "end": 36.82
+    },
+    {
+      "name": "store_open",
+      "start": 36.82,
+      "end": 40.12
+    },
+    {
+      "name": "variable_is",
+      "start": 40.12,
+      "end": 46.54
+    },
+    {
+      "name": "score_example",
+      "start": 46.54,
+      "end": 50.86
+    },
+    {
+      "name": "can_change",
+      "start": 50.86,
+      "end": 53.84
+    },
+    {
+      "name": "constant_is",
+      "start": 53.84,
+      "end": 59.94
+    },
+    {
+      "name": "max_mark",
+      "start": 59.94,
+      "end": 67.32
+    },
+    {
+      "name": "easier_update",
+      "start": 67.32,
+      "end": 72.86
+    },
+    {
+      "name": "one_place",
+      "start": 72.86,
+      "end": 76.06
+    },
+    {
+      "name": "types_open",
+      "start": 76.06,
+      "end": 80.3
+    },
+    {
+      "name": "integer",
+      "start": 80.3,
+      "end": 86.56
+    },
+    {
+      "name": "real",
+      "start": 86.56,
+      "end": 92.64
+    },
+    {
+      "name": "character",
+      "start": 92.64,
+      "end": 97.82
+    },
+    {
+      "name": "string_type",
+      "start": 97.82,
+      "end": 102.82
+    },
+    {
+      "name": "boolean",
+      "start": 102.82,
+      "end": 107.02
+    },
+    {
+      "name": "choose_type",
+      "start": 107.02,
+      "end": 110.78
+    },
+    {
+      "name": "price_real",
+      "start": 110.78,
+      "end": 114.24
+    },
+    {
+      "name": "mark_integer",
+      "start": 114.24,
+      "end": 117.62
+    },
+    {
+      "name": "attendance",
+      "start": 117.62,
+      "end": 123.8
+    },
+    {
+      "name": "ioa_open",
+      "start": 123.8,
+      "end": 129.3
+    },
+    {
+      "name": "input_is",
+      "start": 129.3,
+      "end": 132.08
+    },
+    {
+      "name": "output_is",
+      "start": 132.08,
+      "end": 137.44
+    },
+    {
+      "name": "assign_is",
+      "start": 137.44,
+      "end": 142.98
+    },
+    {
+      "name": "left_arrow",
+      "start": 142.98,
+      "end": 146.3
+    },
+    {
+      "name": "say_gets",
+      "start": 146.3,
+      "end": 150.16
+    },
+    {
+      "name": "score_gets",
+      "start": 150.16,
+      "end": 156.84
+    },
+    {
+      "name": "equals_different",
+      "start": 156.84,
+      "end": 160.16
+    },
+    {
+      "name": "compares",
+      "start": 160.16,
+      "end": 163.14
+    },
+    {
+      "name": "remember_both",
+      "start": 163.14,
+      "end": 171.22
+    },
+    {
+      "name": "prompt_name",
+      "start": 171.22,
+      "end": 179.74
+    },
+    {
+      "name": "basic_ops",
+      "start": 179.74,
+      "end": 185.84
+    },
+    {
+      "name": "select_open",
+      "start": 185.84,
+      "end": 192.1
+    },
+    {
+      "name": "sequence_is",
+      "start": 192.1,
+      "end": 195.86
+    },
+    {
+      "name": "two_numbers",
+      "start": 195.86,
+      "end": 200.52
+    },
+    {
+      "name": "selection_is",
+      "start": 200.52,
+      "end": 205.0
+    },
+    {
+      "name": "if_tests",
+      "start": 205.0,
+      "end": 207.6
+    },
+    {
+      "name": "grade_a",
+      "start": 207.6,
+      "end": 211.14
+    },
+    {
+      "name": "checks_mark",
+      "start": 211.14,
+      "end": 214.96
+    },
+    {
+      "name": "if_true",
+      "start": 214.96,
+      "end": 218.86
+    },
+    {
+      "name": "otherwise",
+      "start": 218.86,
+      "end": 221.68
+    },
+    {
+      "name": "exact",
+      "start": 221.68,
+      "end": 224.96
+    },
+    {
+      "name": "too_vague",
+      "start": 224.96,
+      "end": 230.88
+    },
+    {
+      "name": "clear_test",
+      "start": 230.88,
+      "end": 234.58
+    },
+    {
+      "name": "case_is",
+      "start": 234.58,
+      "end": 240.65
+    },
+    {
+      "name": "menu",
+      "start": 240.65,
+      "end": 250.63
+    },
+    {
+      "name": "use_if",
+      "start": 250.63,
+      "end": 254.15
+    },
+    {
+      "name": "use_case",
+      "start": 254.15,
+      "end": 260.23
+    },
+    {
+      "name": "loops_open",
+      "start": 260.23,
+      "end": 264.51
+    },
+    {
+      "name": "three_loops",
+      "start": 264.51,
+      "end": 269.57
+    },
+    {
+      "name": "for_known",
+      "start": 269.57,
+      "end": 275.29
+    },
+    {
+      "name": "for_example",
+      "start": 275.29,
+      "end": 281.23
+    },
+    {
+      "name": "counter",
+      "start": 281.23,
+      "end": 287.53
+    },
+    {
+      "name": "while_is",
+      "start": 287.53,
+      "end": 290.53
+    },
+    {
+      "name": "checked_before",
+      "start": 290.53,
+      "end": 294.49
+    },
+    {
+      "name": "zero_times",
+      "start": 294.49,
+      "end": 299.61
+    },
+    {
+      "name": "password",
+      "start": 299.61,
+      "end": 305.03
+    },
+    {
+      "name": "keep_asking",
+      "start": 305.03,
+      "end": 309.35
+    },
+    {
+      "name": "already_correct",
+      "start": 309.35,
+      "end": 314.93
+    },
+    {
+      "name": "repeat_is",
+      "start": 314.93,
+      "end": 320.29
+    },
+    {
+      "name": "at_least_once",
+      "start": 320.29,
+      "end": 323.83
+    },
+    {
+      "name": "mark_range",
+      "start": 323.83,
+      "end": 329.59
+    },
+    {
+      "name": "first_input",
+      "start": 329.59,
+      "end": 333.39
+    },
+    {
+      "name": "useful_when",
+      "start": 333.39,
+      "end": 338.75
+    },
+    {
+      "name": "key_difference",
+      "start": 338.75,
+      "end": 341.89
+    },
+    {
+      "name": "while_before",
+      "start": 341.89,
+      "end": 346.23
+    },
+    {
+      "name": "repeat_after",
+      "start": 346.23,
+      "end": 351.33
+    },
+    {
+      "name": "count_open",
+      "start": 351.33,
+      "end": 354.99
+    },
+    {
+      "name": "twenty_marks",
+      "start": 354.99,
+      "end": 361.67
+    },
+    {
+      "name": "set_total",
+      "start": 361.67,
+      "end": 364.43
+    },
+    {
+      "name": "set_count",
+      "start": 364.43,
+      "end": 367.21
+    },
+    {
+      "name": "for_each",
+      "start": 367.21,
+      "end": 372.37
+    },
+    {
+      "name": "check_fifty",
+      "start": 372.37,
+      "end": 375.03
+    },
+    {
+      "name": "increase",
+      "start": 375.03,
+      "end": 377.77
+    },
+    {
+      "name": "average",
+      "start": 377.77,
+      "end": 382.75
+    },
+    {
+      "name": "init_matters",
+      "start": 382.75,
+      "end": 384.47
+    },
+    {
+      "name": "unpredictable",
+      "start": 384.47,
+      "end": 390.85
+    },
+    {
+      "name": "counter_init",
+      "start": 390.85,
+      "end": 397.77
+    },
+    {
+      "name": "never_stop",
+      "start": 397.77,
+      "end": 401.97
+    },
+    {
+      "name": "ops_open",
+      "start": 401.97,
+      "end": 405.51
+    },
+    {
+      "name": "arithmetic",
+      "start": 405.51,
+      "end": 408.83
+    },
+    {
+      "name": "five_ops",
+      "start": 408.83,
+      "end": 415.57
+    },
+    {
+      "name": "divmod_important",
+      "start": 415.57,
+      "end": 418.03
+    },
+    {
+      "name": "div_is",
+      "start": 418.03,
+      "end": 421.19
+    },
+    {
+      "name": "mod_is",
+      "start": 421.19,
+      "end": 424.09
+    },
+    {
+      "name": "seventeen",
+      "start": 424.09,
+      "end": 429.27
+    },
+    {
+      "name": "div_result",
+      "start": 429.27,
+      "end": 432.19
+    },
+    {
+      "name": "mod_result",
+      "start": 432.19,
+      "end": 434.93
+    },
+    {
+      "name": "relational",
+      "start": 434.93,
+      "end": 437.47
+    },
+    {
+      "name": "six_relational",
+      "start": 437.47,
+      "end": 447.31
+    },
+    {
+      "name": "logical",
+      "start": 447.31,
+      "end": 450.39
+    },
+    {
+      "name": "and_is",
+      "start": 450.39,
+      "end": 454.75
+    },
+    {
+      "name": "or_is",
+      "start": 454.75,
+      "end": 458.37
+    },
+    {
+      "name": "not_is",
+      "start": 458.37,
+      "end": 461.95
+    },
+    {
+      "name": "valid_mark",
+      "start": 461.95,
+      "end": 469.25
+    },
+    {
+      "name": "both_parts",
+      "start": 469.25,
+      "end": 472.13
+    },
+    {
+      "name": "strings_open",
+      "start": 472.13,
+      "end": 475.83
+    },
+    {
+      "name": "string_is",
+      "start": 475.83,
+      "end": 478.65
+    },
+    {
+      "name": "length_is",
+      "start": 478.65,
+      "end": 482.21
+    },
+    {
+      "name": "code_four",
+      "start": 482.21,
+      "end": 485.49
+    },
+    {
+      "name": "substring_is",
+      "start": 485.49,
+      "end": 489.51
+    },
+    {
+      "name": "substring_ex",
+      "start": 489.51,
+      "end": 494.79
+    },
+    {
+      "name": "ucase",
+      "start": 494.79,
+      "end": 500.79
+    },
+    {
+      "name": "useful_for",
+      "start": 500.79,
+      "end": 507.31
+    },
+    {
+      "name": "read_carefully",
+      "start": 507.31,
+      "end": 515.31
+    },
+    {
+      "name": "nesting_open",
+      "start": 515.31,
+      "end": 519.91
+    },
+    {
+      "name": "called_nesting",
+      "start": 519.91,
+      "end": 522.57
+    },
+    {
+      "name": "loop_student",
+      "start": 522.57,
+      "end": 529.25
+    },
+    {
+      "name": "indentation",
+      "start": 529.25,
+      "end": 532.43
+    },
+    {
+      "name": "match_ending",
+      "start": 532.43,
+      "end": 535.97
+    },
+    {
+      "name": "three_levels",
+      "start": 535.97,
+      "end": 541.03
+    },
+    {
+      "name": "avoid",
+      "start": 541.03,
+      "end": 543.59
+    },
+    {
+      "name": "clear_easier",
+      "start": 543.59,
+      "end": 547.43
+    },
+    {
+      "name": "modules_open",
+      "start": 547.43,
+      "end": 552.55
+    },
+    {
+      "name": "procedure_is",
+      "start": 552.55,
+      "end": 558.49
+    },
+    {
+      "name": "no_return",
+      "start": 558.49,
+      "end": 561.81
+    },
+    {
+      "name": "function_is",
+      "start": 561.81,
+      "end": 568.59
+    },
+    {
+      "name": "square_fn",
+      "start": 568.59,
+      "end": 575.19
+    },
+    {
+      "name": "display_proc",
+      "start": 575.19,
+      "end": 581.33
+    },
+    {
+      "name": "call",
+      "start": 581.33,
+      "end": 584.03
+    },
+    {
+      "name": "in_expression",
+      "start": 584.03,
+      "end": 588.85
+    },
+    {
+      "name": "assigned",
+      "start": 588.85,
+      "end": 593.05
+    },
+    {
+      "name": "params_open",
+      "start": 593.05,
+      "end": 596.95
+    },
+    {
+      "name": "parameter_is",
+      "start": 596.95,
+      "end": 603.01
+    },
+    {
+      "name": "argument_is",
+      "start": 603.01,
+      "end": 611.81
+    },
+    {
+      "name": "aisha",
+      "start": 611.81,
+      "end": 616.73
+    },
+    {
+      "name": "local_is",
+      "start": 616.73,
+      "end": 622.63
+    },
+    {
+      "name": "global_is",
+      "start": 622.63,
+      "end": 626.31
+    },
+    {
+      "name": "reduce_dependence",
+      "start": 626.31,
+      "end": 632.49
+    },
+    {
+      "name": "easier_maintain",
+      "start": 632.49,
+      "end": 636.39
+    },
+    {
+      "name": "returns_value",
+      "start": 636.39,
+      "end": 639.21
+    },
+    {
+      "name": "used_by",
+      "start": 639.21,
+      "end": 644.55
+    },
+    {
+      "name": "style_open",
+      "start": 644.55,
+      "end": 647.75
+    },
+    {
+      "name": "meaningful",
+      "start": 647.75,
+      "end": 652.29
+    },
+    {
+      "name": "indentation2",
+      "start": 652.29,
+      "end": 656.59
+    },
+    {
+      "name": "use_constants",
+      "start": 656.59,
+      "end": 660.53
+    },
+    {
+      "name": "comments",
+      "start": 660.53,
+      "end": 665.53
+    },
+    {
+      "name": "avoid_comments",
+      "start": 665.53,
+      "end": 669.63
+    },
+    {
+      "name": "add_one",
+      "start": 669.63,
+      "end": 677.97
+    },
+    {
+      "name": "small_modules",
+      "start": 677.97,
+      "end": 683.37
+    },
+    {
+      "name": "library",
+      "start": 683.37,
+      "end": 687.31
+    },
+    {
+      "name": "div_lib",
+      "start": 687.31,
+      "end": 692.45
+    },
+    {
+      "name": "round",
+      "start": 692.45,
+      "end": 697.61
+    },
+    {
+      "name": "random",
+      "start": 697.61,
+      "end": 703.69
+    },
+    {
+      "name": "random_six",
+      "start": 703.69,
+      "end": 710.73
+    },
+    {
+      "name": "understand_returns",
+      "start": 710.73,
+      "end": 718.21
+    },
+    {
+      "name": "arrays_open",
+      "start": 718.21,
+      "end": 723.71
+    },
+    {
+      "name": "index_access",
+      "start": 723.71,
+      "end": 727.59
+    },
+    {
+      "name": "mark_array",
+      "start": 727.59,
+      "end": 731.07
+    },
+    {
+      "name": "loop_input",
+      "start": 731.07,
+      "end": 735.23
+    },
+    {
+      "name": "zero_or_one",
+      "start": 735.23,
+      "end": 740.69
+    },
+    {
+      "name": "dont_assume",
+      "start": 740.69,
+      "end": 745.83
+    },
+    {
+      "name": "why_arrays",
+      "start": 745.83,
+      "end": 751.85
+    },
+    {
+      "name": "thirty_vars",
+      "start": 751.85,
+      "end": 757.33
+    },
+    {
+      "name": "loop_every",
+      "start": 757.33,
+      "end": 761.19
+    },
+    {
+      "name": "twod_open",
+      "start": 761.19,
+      "end": 764.19
+    },
+    {
+      "name": "rows_cols",
+      "start": 764.19,
+      "end": 767.89
+    },
+    {
+      "name": "seating",
+      "start": 767.89,
+      "end": 773.61
+    },
+    {
+      "name": "attendance_table",
+      "start": 773.61,
+      "end": 780.23
+    },
+    {
+      "name": "nested_loops",
+      "start": 780.23,
+      "end": 784.15
+    },
+    {
+      "name": "outer",
+      "start": 784.15,
+      "end": 786.45
+    },
+    {
+      "name": "inner",
+      "start": 786.45,
+      "end": 789.03
+    },
+    {
+      "name": "each_position",
+      "start": 789.03,
+      "end": 794.51
+    },
+    {
+      "name": "common_error",
+      "start": 794.51,
+      "end": 799.79
+    },
+    {
+      "name": "check_both",
+      "start": 799.79,
+      "end": 804.29
+    },
+    {
+      "name": "files_open",
+      "start": 804.29,
+      "end": 808.17
+    },
+    {
+      "name": "remain",
+      "start": 808.17,
+      "end": 812.41
+    },
+    {
+      "name": "open_mode",
+      "start": 812.41,
+      "end": 816.45
+    },
+    {
+      "name": "read_mode",
+      "start": 816.45,
+      "end": 819.97
+    },
+    {
+      "name": "write_mode",
+      "start": 819.97,
+      "end": 824.93
+    },
+    {
+      "name": "may_create",
+      "start": 824.93,
+      "end": 829.15
+    },
+    {
+      "name": "close_it",
+      "start": 829.15,
+      "end": 834.01
+    },
+    {
+      "name": "closing_helps",
+      "start": 834.01,
+      "end": 840.37
+    },
+    {
+      "name": "not_read",
+      "start": 840.37,
+      "end": 846.37
+    },
+    {
+      "name": "every_closed",
+      "start": 846.37,
+      "end": 850.07
+    },
+    {
+      "name": "names_example",
+      "start": 850.07,
+      "end": 857.51
+    },
+    {
+      "name": "results_example",
+      "start": 857.51,
+      "end": 864.57
+    },
+    {
+      "name": "plan_open",
+      "start": 864.57,
+      "end": 870.31
+    },
+    {
+      "name": "identify",
+      "start": 870.31,
+      "end": 875.11
+    },
+    {
+      "name": "choose_types",
+      "start": 875.11,
+      "end": 880.35
+    },
+    {
+      "name": "validation",
+      "start": 880.35,
+      "end": 884.55
+    },
+    {
+      "name": "separate",
+      "start": 884.55,
+      "end": 891.21
+    },
+    {
+      "name": "use_loops",
+      "start": 891.21,
+      "end": 894.15
+    },
+    {
+      "name": "trace_cases",
+      "start": 894.15,
+      "end": 899.29
+    },
+    {
+      "name": "zero_hundred",
+      "start": 899.29,
+      "end": 908.43
+    },
+    {
+      "name": "reduces_errors",
+      "start": 908.43,
+      "end": 914.51
+    },
+    {
+      "name": "recap_open",
+      "start": 914.51,
+      "end": 916.81
+    },
+    {
+      "name": "r_variables",
+      "start": 916.81,
+      "end": 919.51
+    },
+    {
+      "name": "r_constants",
+      "start": 919.51,
+      "end": 922.95
+    },
+    {
+      "name": "r_types",
+      "start": 922.95,
+      "end": 926.73
+    },
+    {
+      "name": "r_ioa",
+      "start": 926.73,
+      "end": 933.91
+    },
+    {
+      "name": "r_selection",
+      "start": 933.91,
+      "end": 939.11
+    },
+    {
+      "name": "r_for",
+      "start": 939.11,
+      "end": 943.99
+    },
+    {
+      "name": "r_while",
+      "start": 943.99,
+      "end": 947.75
+    },
+    {
+      "name": "r_repeat",
+      "start": 947.75,
+      "end": 952.85
+    },
+    {
+      "name": "r_modules",
+      "start": 952.85,
+      "end": 957.93
+    },
+    {
+      "name": "r_params",
+      "start": 957.93,
+      "end": 962.99
+    },
+    {
+      "name": "r_arrays",
+      "start": 962.99,
+      "end": 969.51
+    },
+    {
+      "name": "r_files",
+      "start": 969.51,
+      "end": 972.91
+    },
+    {
+      "name": "exam_open",
+      "start": 972.91,
+      "end": 976.29
+    },
+    {
+      "name": "exam_arrow",
+      "start": 976.29,
+      "end": 981.11
+    },
+    {
+      "name": "exam_init",
+      "start": 981.11,
+      "end": 984.77
+    },
+    {
+      "name": "exam_loop",
+      "start": 984.77,
+      "end": 987.33
+    },
+    {
+      "name": "exam_index",
+      "start": 987.33,
+      "end": 990.25
+    },
+    {
+      "name": "exam_twod",
+      "start": 990.25,
+      "end": 994.27
+    },
+    {
+      "name": "exam_indent",
+      "start": 994.27,
+      "end": 1001.41
+    },
+    {
+      "name": "exam_trace",
+      "start": 1001.41,
+      "end": 1011.09
+    },
+    {
+      "name": "close",
+      "start": 1011.09,
+      "end": 1017.992
+    }
+  ]
+}
