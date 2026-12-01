@@ -1,0 +1,831 @@
+{
+  "scene": "cs.databases",
+  "duration": 918.11,
+  "beats": [
+    {
+      "name": "open",
+      "start": 0.5,
+      "end": 5.88
+    },
+    {
+      "name": "organized",
+      "start": 5.88,
+      "end": 16.72
+    },
+    {
+      "name": "we_cover",
+      "start": 16.72,
+      "end": 28.44
+    },
+    {
+      "name": "precision",
+      "start": 28.44,
+      "end": 33.4
+    },
+    {
+      "name": "for_exam",
+      "start": 33.4,
+      "end": 37.46
+    },
+    {
+      "name": "small_change",
+      "start": 37.46,
+      "end": 47.2
+    },
+    {
+      "name": "stores_open",
+      "start": 47.2,
+      "end": 51.74
+    },
+    {
+      "name": "row_and_column",
+      "start": 51.74,
+      "end": 59.56
+    },
+    {
+      "name": "field_is",
+      "start": 59.56,
+      "end": 64.18
+    },
+    {
+      "name": "student_table",
+      "start": 64.18,
+      "end": 73.02
+    },
+    {
+      "name": "each_row",
+      "start": 73.02,
+      "end": 77.3
+    },
+    {
+      "name": "each_column",
+      "start": 77.3,
+      "end": 82.1
+    },
+    {
+      "name": "record_is",
+      "start": 82.1,
+      "end": 89.12
+    },
+    {
+      "name": "table_is",
+      "start": 89.12,
+      "end": 93.98
+    },
+    {
+      "name": "remember",
+      "start": 93.98,
+      "end": 97.12
+    },
+    {
+      "name": "one_attribute",
+      "start": 97.12,
+      "end": 100.18
+    },
+    {
+      "name": "one_row",
+      "start": 100.18,
+      "end": 104.24
+    },
+    {
+      "name": "collection",
+      "start": 104.24,
+      "end": 111.64
+    },
+    {
+      "name": "types_open",
+      "start": 111.64,
+      "end": 118.92
+    },
+    {
+      "name": "text_type",
+      "start": 118.92,
+      "end": 126.84
+    },
+    {
+      "name": "char_type",
+      "start": 126.84,
+      "end": 133.0
+    },
+    {
+      "name": "boolean_type",
+      "start": 133.0,
+      "end": 140.3
+    },
+    {
+      "name": "pass_or_fail",
+      "start": 140.3,
+      "end": 142.9
+    },
+    {
+      "name": "integer_type",
+      "start": 142.9,
+      "end": 152.04
+    },
+    {
+      "name": "real_type",
+      "start": 152.04,
+      "end": 160.72
+    },
+    {
+      "name": "half_student",
+      "start": 160.72,
+      "end": 170.9
+    },
+    {
+      "name": "date_type",
+      "start": 170.9,
+      "end": 178.6
+    },
+    {
+      "name": "looks_numeric",
+      "start": 178.6,
+      "end": 182.58
+    },
+    {
+      "name": "not_integer",
+      "start": 182.58,
+      "end": 186.62
+    },
+    {
+      "name": "phone_text",
+      "start": 186.62,
+      "end": 195.4
+    },
+    {
+      "name": "no_arithmetic",
+      "start": 195.4,
+      "end": 203.38
+    },
+    {
+      "name": "codes_text",
+      "start": 203.38,
+      "end": 214.47
+    },
+    {
+      "name": "key_open",
+      "start": 214.47,
+      "end": 221.81
+    },
+    {
+      "name": "must_differ",
+      "start": 221.81,
+      "end": 230.41
+    },
+    {
+      "name": "id_better",
+      "start": 230.41,
+      "end": 233.77
+    },
+    {
+      "name": "two_ibrahims",
+      "start": 233.77,
+      "end": 236.59
+    },
+    {
+      "name": "same_id",
+      "start": 236.59,
+      "end": 240.13
+    },
+    {
+      "name": "same_name",
+      "start": 240.13,
+      "end": 242.51
+    },
+    {
+      "name": "name_changes",
+      "start": 242.51,
+      "end": 246.19
+    },
+    {
+      "name": "stable_id",
+      "start": 246.19,
+      "end": 251.05
+    },
+    {
+      "name": "not_just_example",
+      "start": 251.05,
+      "end": 258.57
+    },
+    {
+      "name": "future_records",
+      "start": 258.57,
+      "end": 267.31
+    },
+    {
+      "name": "sql_open",
+      "start": 267.31,
+      "end": 272.97
+    },
+    {
+      "name": "retrieve",
+      "start": 272.97,
+      "end": 277.55
+    },
+    {
+      "name": "four_clauses",
+      "start": 277.55,
+      "end": 285.85
+    },
+    {
+      "name": "remember_that",
+      "start": 285.85,
+      "end": 290.05
+    },
+    {
+      "name": "select_does",
+      "start": 290.05,
+      "end": 295.91
+    },
+    {
+      "name": "from_does",
+      "start": 295.91,
+      "end": 300.01
+    },
+    {
+      "name": "where_does",
+      "start": 300.01,
+      "end": 307.33
+    },
+    {
+      "name": "order_does",
+      "start": 307.33,
+      "end": 309.85
+    },
+    {
+      "name": "uppercase",
+      "start": 309.85,
+      "end": 315.25
+    },
+    {
+      "name": "quotes",
+      "start": 315.25,
+      "end": 320.27
+    },
+    {
+      "name": "clause_order",
+      "start": 320.27,
+      "end": 325.39
+    },
+    {
+      "name": "order_list",
+      "start": 325.39,
+      "end": 332.07
+    },
+    {
+      "name": "example_query",
+      "start": 332.07,
+      "end": 340.41
+    },
+    {
+      "name": "at_least_70",
+      "start": 340.41,
+      "end": 349.29
+    },
+    {
+      "name": "physics",
+      "start": 349.29,
+      "end": 358.27
+    },
+    {
+      "name": "understand_each",
+      "start": 358.27,
+      "end": 366.09
+    },
+    {
+      "name": "select_controls",
+      "start": 366.09,
+      "end": 370.29
+    },
+    {
+      "name": "from_tells",
+      "start": 370.29,
+      "end": 375.29
+    },
+    {
+      "name": "where_decides",
+      "start": 375.29,
+      "end": 379.87
+    },
+    {
+      "name": "order_controls",
+      "start": 379.87,
+      "end": 384.57
+    },
+    {
+      "name": "not_ecommerce",
+      "start": 384.57,
+      "end": 396.05
+    },
+    {
+      "name": "filter_open",
+      "start": 396.05,
+      "end": 399.31
+    },
+    {
+      "name": "paid_and_80",
+      "start": 399.31,
+      "end": 404.73
+    },
+    {
+      "name": "average_80",
+      "start": 404.73,
+      "end": 408.91
+    },
+    {
+      "name": "two_conditions",
+      "start": 408.91,
+      "end": 414.19
+    },
+    {
+      "name": "and_means",
+      "start": 414.19,
+      "end": 417.81
+    },
+    {
+      "name": "only_if",
+      "start": 417.81,
+      "end": 424.77
+    },
+    {
+      "name": "and_narrows",
+      "start": 424.77,
+      "end": 430.67
+    },
+    {
+      "name": "or_differs",
+      "start": 430.67,
+      "end": 432.99
+    },
+    {
+      "name": "or_means",
+      "start": 432.99,
+      "end": 435.77
+    },
+    {
+      "name": "or_example",
+      "start": 435.77,
+      "end": 442.01
+    },
+    {
+      "name": "either_or_both",
+      "start": 442.01,
+      "end": 448.65
+    },
+    {
+      "name": "or_allows_more",
+      "start": 448.65,
+      "end": 452.83
+    },
+    {
+      "name": "makes_sense",
+      "start": 452.83,
+      "end": 458.43
+    },
+    {
+      "name": "aisha",
+      "start": 458.43,
+      "end": 462.11
+    },
+    {
+      "name": "bilal",
+      "start": 462.11,
+      "end": 471.13
+    },
+    {
+      "name": "chen",
+      "start": 471.13,
+      "end": 476.09
+    },
+    {
+      "name": "results_are",
+      "start": 476.09,
+      "end": 480.13
+    },
+    {
+      "name": "test_each",
+      "start": 480.13,
+      "end": 486.43
+    },
+    {
+      "name": "dont_stop",
+      "start": 486.43,
+      "end": 491.93
+    },
+    {
+      "name": "sort_open",
+      "start": 491.93,
+      "end": 494.61
+    },
+    {
+      "name": "sorts_results",
+      "start": 494.61,
+      "end": 497.07
+    },
+    {
+      "name": "ascending",
+      "start": 497.07,
+      "end": 501.59
+    },
+    {
+      "name": "a_to_z",
+      "start": 501.59,
+      "end": 504.61
+    },
+    {
+      "name": "descending",
+      "start": 504.61,
+      "end": 511.07
+    },
+    {
+      "name": "dob_ascending",
+      "start": 511.07,
+      "end": 517.61
+    },
+    {
+      "name": "average_descending",
+      "start": 517.61,
+      "end": 524.63
+    },
+    {
+      "name": "display_only",
+      "start": 524.63,
+      "end": 528.99
+    },
+    {
+      "name": "not_stored",
+      "start": 528.99,
+      "end": 535.49
+    },
+    {
+      "name": "cambridge_words",
+      "start": 535.49,
+      "end": 542.09
+    },
+    {
+      "name": "key_thing",
+      "start": 542.09,
+      "end": 544.57
+    },
+    {
+      "name": "shorter_forms",
+      "start": 544.57,
+      "end": 555.43
+    },
+    {
+      "name": "totals_open",
+      "start": 555.43,
+      "end": 559.43
+    },
+    {
+      "name": "sum_adds",
+      "start": 559.43,
+      "end": 563.87
+    },
+    {
+      "name": "sum_example",
+      "start": 563.87,
+      "end": 569.47
+    },
+    {
+      "name": "count_counts",
+      "start": 569.47,
+      "end": 573.39
+    },
+    {
+      "name": "count_example",
+      "start": 573.39,
+      "end": 578.19
+    },
+    {
+      "name": "count_query",
+      "start": 578.19,
+      "end": 586.23
+    },
+    {
+      "name": "distinguish",
+      "start": 586.23,
+      "end": 588.97
+    },
+    {
+      "name": "sum_numeric",
+      "start": 588.97,
+      "end": 594.95
+    },
+    {
+      "name": "predict_open",
+      "start": 594.95,
+      "end": 599.93
+    },
+    {
+      "name": "disciplined",
+      "start": 599.93,
+      "end": 601.81
+    },
+    {
+      "name": "step_from",
+      "start": 601.81,
+      "end": 607.41
+    },
+    {
+      "name": "step_where",
+      "start": 607.41,
+      "end": 611.83
+    },
+    {
+      "name": "step_discard",
+      "start": 611.83,
+      "end": 615.33
+    },
+    {
+      "name": "step_select",
+      "start": 615.33,
+      "end": 622.29
+    },
+    {
+      "name": "step_order",
+      "start": 622.29,
+      "end": 627.59
+    },
+    {
+      "name": "predict_example",
+      "start": 627.59,
+      "end": 633.09
+    },
+    {
+      "name": "then_sorting",
+      "start": 633.09,
+      "end": 636.59
+    },
+    {
+      "name": "aisha_qualifies",
+      "start": 636.59,
+      "end": 642.03
+    },
+    {
+      "name": "bilal_excluded",
+      "start": 642.03,
+      "end": 646.69
+    },
+    {
+      "name": "chen_qualifies",
+      "start": 646.69,
+      "end": 649.95
+    },
+    {
+      "name": "chen_first",
+      "start": 649.95,
+      "end": 657.15
+    },
+    {
+      "name": "prevents_mistakes",
+      "start": 657.15,
+      "end": 665.73
+    },
+    {
+      "name": "design_open",
+      "start": 665.73,
+      "end": 670.29
+    },
+    {
+      "name": "identify_entity",
+      "start": 670.29,
+      "end": 673.01
+    },
+    {
+      "name": "entity_examples",
+      "start": 673.01,
+      "end": 678.97
+    },
+    {
+      "name": "one_field_each",
+      "start": 678.97,
+      "end": 682.91
+    },
+    {
+      "name": "avoid_several",
+      "start": 682.91,
+      "end": 687.35
+    },
+    {
+      "name": "choose_types",
+      "start": 687.35,
+      "end": 690.51
+    },
+    {
+      "name": "select_key",
+      "start": 690.51,
+      "end": 695.51
+    },
+    {
+      "name": "add_validation",
+      "start": 695.51,
+      "end": 702.07
+    },
+    {
+      "name": "bookstore",
+      "start": 702.07,
+      "end": 706.11
+    },
+    {
+      "name": "book_fields",
+      "start": 706.11,
+      "end": 710.83
+    },
+    {
+      "name": "code_key",
+      "start": 710.83,
+      "end": 715.95
+    },
+    {
+      "name": "title_presence",
+      "start": 715.95,
+      "end": 721.37
+    },
+    {
+      "name": "price_real",
+      "start": 721.37,
+      "end": 728.47
+    },
+    {
+      "name": "date_field",
+      "start": 728.47,
+      "end": 733.07
+    },
+    {
+      "name": "stock_boolean",
+      "start": 733.07,
+      "end": 740.57
+    },
+    {
+      "name": "each_decision",
+      "start": 740.57,
+      "end": 749.03
+    },
+    {
+      "name": "validation_open",
+      "start": 749.03,
+      "end": 751.43
+    },
+    {
+      "name": "validation_checks",
+      "start": 751.43,
+      "end": 756.95
+    },
+    {
+      "name": "range_check",
+      "start": 756.95,
+      "end": 760.51
+    },
+    {
+      "name": "presence_check",
+      "start": 760.51,
+      "end": 767.77
+    },
+    {
+      "name": "cannot_prove",
+      "start": 767.77,
+      "end": 771.01
+    },
+    {
+      "name": "ninety_nine",
+      "start": 771.01,
+      "end": 777.55
+    },
+    {
+      "name": "could_be_wrong",
+      "start": 777.55,
+      "end": 781.67
+    },
+    {
+      "name": "improves_quality",
+      "start": 781.67,
+      "end": 787.15
+    },
+    {
+      "name": "exam_answer",
+      "start": 787.15,
+      "end": 796.89
+    },
+    {
+      "name": "recap_open",
+      "start": 796.89,
+      "end": 798.79
+    },
+    {
+      "name": "r_field",
+      "start": 798.79,
+      "end": 803.39
+    },
+    {
+      "name": "r_record",
+      "start": 803.39,
+      "end": 806.97
+    },
+    {
+      "name": "r_table",
+      "start": 806.97,
+      "end": 812.81
+    },
+    {
+      "name": "r_types",
+      "start": 812.81,
+      "end": 821.43
+    },
+    {
+      "name": "r_key",
+      "start": 821.43,
+      "end": 826.71
+    },
+    {
+      "name": "r_select",
+      "start": 826.71,
+      "end": 830.65
+    },
+    {
+      "name": "r_from",
+      "start": 830.65,
+      "end": 837.79
+    },
+    {
+      "name": "r_and",
+      "start": 837.79,
+      "end": 840.79
+    },
+    {
+      "name": "r_or",
+      "start": 840.79,
+      "end": 844.89
+    },
+    {
+      "name": "r_sum",
+      "start": 844.89,
+      "end": 848.75
+    },
+    {
+      "name": "r_count",
+      "start": 848.75,
+      "end": 852.01
+    },
+    {
+      "name": "r_predict",
+      "start": 852.01,
+      "end": 859.73
+    },
+    {
+      "name": "r_sort",
+      "start": 859.73,
+      "end": 867.33
+    },
+    {
+      "name": "habits_open",
+      "start": 867.33,
+      "end": 873.49
+    },
+    {
+      "name": "habit_key",
+      "start": 873.49,
+      "end": 881.35
+    },
+    {
+      "name": "habit_order",
+      "start": 881.35,
+      "end": 884.31
+    },
+    {
+      "name": "habit_conditions",
+      "start": 884.31,
+      "end": 888.07
+    },
+    {
+      "name": "habit_validation",
+      "start": 888.07,
+      "end": 892.83
+    },
+    {
+      "name": "not_prove",
+      "start": 892.83,
+      "end": 897.37
+    },
+    {
+      "name": "workbook",
+      "start": 897.37,
+      "end": 903.17
+    },
+    {
+      "name": "ordered_it",
+      "start": 903.17,
+      "end": 910.93
+    },
+    {
+      "name": "practice",
+      "start": 910.93,
+      "end": 913.37
+    },
+    {
+      "name": "close",
+      "start": 913.37,
+      "end": 918.11
+    }
+  ]
+}
