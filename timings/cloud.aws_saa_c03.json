@@ -1,0 +1,481 @@
+{
+  "scene": "cloud.aws_saa_c03",
+  "duration": 548.65,
+  "beats": [
+    {
+      "name": "open",
+      "start": 0.5,
+      "end": 11.26
+    },
+    {
+      "name": "current_guide",
+      "start": 11.26,
+      "end": 17.86
+    },
+    {
+      "name": "still_c03",
+      "start": 17.86,
+      "end": 21.32
+    },
+    {
+      "name": "recent_updates",
+      "start": 21.32,
+      "end": 24.6
+    },
+    {
+      "name": "not_new_exam",
+      "start": 24.6,
+      "end": 28.44
+    },
+    {
+      "name": "in_this_video",
+      "start": 28.44,
+      "end": 35.46
+    },
+    {
+      "name": "study_plan",
+      "start": 35.46,
+      "end": 45.98
+    },
+    {
+      "name": "ace_it",
+      "start": 45.98,
+      "end": 54.1
+    },
+    {
+      "name": "version",
+      "start": 54.1,
+      "end": 63.48
+    },
+    {
+      "name": "transcoder_out",
+      "start": 63.48,
+      "end": 69.36
+    },
+    {
+      "name": "five_removed",
+      "start": 69.36,
+      "end": 75.26
+    },
+    {
+      "name": "blockchain",
+      "start": 75.26,
+      "end": 83.0
+    },
+    {
+      "name": "treat_as",
+      "start": 83.0,
+      "end": 87.02
+    },
+    {
+      "name": "not_throw_out",
+      "start": 87.02,
+      "end": 89.56
+    },
+    {
+      "name": "check_again",
+      "start": 89.56,
+      "end": 96.4
+    },
+    {
+      "name": "short_forms",
+      "start": 96.4,
+      "end": 100.46
+    },
+    {
+      "name": "sns_example",
+      "start": 100.46,
+      "end": 107.34
+    },
+    {
+      "name": "help_feature",
+      "start": 107.34,
+      "end": 116.2
+    },
+    {
+      "name": "learn_common",
+      "start": 116.2,
+      "end": 120.32
+    },
+    {
+      "name": "abbrevs",
+      "start": 120.32,
+      "end": 125.9
+    },
+    {
+      "name": "four_domains",
+      "start": 125.9,
+      "end": 128.94
+    },
+    {
+      "name": "secure_30",
+      "start": 128.94,
+      "end": 133.7
+    },
+    {
+      "name": "resilient",
+      "start": 133.7,
+      "end": 137.74
+    },
+    {
+      "name": "cost_20",
+      "start": 137.74,
+      "end": 142.0
+    },
+    {
+      "name": "more_than_half",
+      "start": 142.0,
+      "end": 148.44
+    },
+    {
+      "name": "strong_attention",
+      "start": 148.44,
+      "end": 151.38
+    },
+    {
+      "name": "dont_neglect",
+      "start": 151.38,
+      "end": 155.06
+    },
+    {
+      "name": "select_architecture",
+      "start": 155.06,
+      "end": 159.97
+    },
+    {
+      "name": "not_names",
+      "start": 159.97,
+      "end": 164.63
+    },
+    {
+      "name": "time_questions",
+      "start": 164.63,
+      "end": 168.93
+    },
+    {
+      "name": "unscored",
+      "start": 168.93,
+      "end": 173.05
+    },
+    {
+      "name": "every_counts",
+      "start": 173.05,
+      "end": 176.91
+    },
+    {
+      "name": "passing_720",
+      "start": 176.91,
+      "end": 185.97
+    },
+    {
+      "name": "need_720",
+      "start": 185.97,
+      "end": 188.81
+    },
+    {
+      "name": "compensatory",
+      "start": 188.81,
+      "end": 192.01
+    },
+    {
+      "name": "pass_overall",
+      "start": 192.01,
+      "end": 196.91
+    },
+    {
+      "name": "scenarios",
+      "start": 196.91,
+      "end": 203.19
+    },
+    {
+      "name": "watch_for",
+      "start": 203.19,
+      "end": 212.29
+    },
+    {
+      "name": "determine",
+      "start": 212.29,
+      "end": 216.61
+    },
+    {
+      "name": "mistake",
+      "start": 216.61,
+      "end": 226.13
+    },
+    {
+      "name": "instead_compare",
+      "start": 226.13,
+      "end": 230.13
+    },
+    {
+      "name": "storage",
+      "start": 230.13,
+      "end": 238.55
+    },
+    {
+      "name": "databases",
+      "start": 238.55,
+      "end": 248.27
+    },
+    {
+      "name": "access_patterns",
+      "start": 248.27,
+      "end": 255.09
+    },
+    {
+      "name": "messaging",
+      "start": 255.09,
+      "end": 263.43
+    },
+    {
+      "name": "queue_or_route",
+      "start": 263.43,
+      "end": 268.49
+    },
+    {
+      "name": "write_down",
+      "start": 268.49,
+      "end": 275.31
+    },
+    {
+      "name": "what_it_costs",
+      "start": 275.31,
+      "end": 278.75
+    },
+    {
+      "name": "what_it_doesnt",
+      "start": 278.75,
+      "end": 280.99
+    },
+    {
+      "name": "separate_similar",
+      "start": 280.99,
+      "end": 287.69
+    },
+    {
+      "name": "six_weeks",
+      "start": 287.69,
+      "end": 292.01
+    },
+    {
+      "name": "week_one",
+      "start": 292.01,
+      "end": 299.11
+    },
+    {
+      "name": "dont_worry",
+      "start": 299.11,
+      "end": 300.59
+    },
+    {
+      "name": "identify_gaps",
+      "start": 300.59,
+      "end": 303.27
+    },
+    {
+      "name": "weeks_two_three",
+      "start": 303.27,
+      "end": 306.91
+    },
+    {
+      "name": "topics_list",
+      "start": 306.91,
+      "end": 317.95
+    },
+    {
+      "name": "sketch",
+      "start": 317.95,
+      "end": 323.41
+    },
+    {
+      "name": "weeks_four_five",
+      "start": 323.41,
+      "end": 327.39
+    },
+    {
+      "name": "compare_options",
+      "start": 327.39,
+      "end": 331.89
+    },
+    {
+      "name": "ask_what_changes",
+      "start": 331.89,
+      "end": 338.93
+    },
+    {
+      "name": "regions",
+      "start": 338.93,
+      "end": 345.51
+    },
+    {
+      "name": "week_six",
+      "start": 345.51,
+      "end": 349.21
+    },
+    {
+      "name": "review_every",
+      "start": 349.21,
+      "end": 353.93
+    },
+    {
+      "name": "group_mistakes",
+      "start": 353.93,
+      "end": 360.83
+    },
+    {
+      "name": "then_study",
+      "start": 360.83,
+      "end": 366.23
+    },
+    {
+      "name": "hands_on",
+      "start": 366.23,
+      "end": 371.03
+    },
+    {
+      "name": "build_vpc",
+      "start": 371.03,
+      "end": 374.63
+    },
+    {
+      "name": "add_workload",
+      "start": 374.63,
+      "end": 379.75
+    },
+    {
+      "name": "change_requirement",
+      "start": 379.75,
+      "end": 387.87
+    },
+    {
+      "name": "explain_reason",
+      "start": 387.87,
+      "end": 391.43
+    },
+    {
+      "name": "why_private",
+      "start": 391.43,
+      "end": 394.51
+    },
+    {
+      "name": "managed_service",
+      "start": 394.51,
+      "end": 397.95
+    },
+    {
+      "name": "az_failure",
+      "start": 397.95,
+      "end": 404.63
+    },
+    {
+      "name": "billable",
+      "start": 404.63,
+      "end": 416.97
+    },
+    {
+      "name": "dont_let_run",
+      "start": 416.97,
+      "end": 422.41
+    },
+    {
+      "name": "plausible",
+      "start": 422.41,
+      "end": 427.49
+    },
+    {
+      "name": "main_goal",
+      "start": 427.49,
+      "end": 433.49
+    },
+    {
+      "name": "constraints",
+      "start": 433.49,
+      "end": 436.03
+    },
+    {
+      "name": "look_for",
+      "start": 436.03,
+      "end": 445.61
+    },
+    {
+      "name": "eliminate",
+      "start": 445.61,
+      "end": 454.53
+    },
+    {
+      "name": "best_fit",
+      "start": 454.53,
+      "end": 462.75
+    },
+    {
+      "name": "not_just_works",
+      "start": 462.75,
+      "end": 467.99
+    },
+    {
+      "name": "must_fit",
+      "start": 467.99,
+      "end": 473.81
+    },
+    {
+      "name": "practice_exams",
+      "start": 473.81,
+      "end": 479.73
+    },
+    {
+      "name": "explain_why",
+      "start": 479.73,
+      "end": 486.83
+    },
+    {
+      "name": "error_log",
+      "start": 486.83,
+      "end": 490.13
+    },
+    {
+      "name": "exam_day",
+      "start": 490.13,
+      "end": 498.43
+    },
+    {
+      "name": "flag_return",
+      "start": 498.43,
+      "end": 501.81
+    },
+    {
+      "name": "multi_response",
+      "start": 501.81,
+      "end": 511.43
+    },
+    {
+      "name": "reminder",
+      "start": 511.43,
+      "end": 519.61
+    },
+    {
+      "name": "core_skill",
+      "start": 519.61,
+      "end": 524.07
+    },
+    {
+      "name": "understand_compare",
+      "start": 524.07,
+      "end": 530.43
+    },
+    {
+      "name": "cta",
+      "start": 530.43,
+      "end": 540.51
+    },
+    {
+      "name": "subscribe",
+      "start": 540.51,
+      "end": 544.21
+    },
+    {
+      "name": "comments",
+      "start": 544.21,
+      "end": 548.65
+    }
+  ]
+}
