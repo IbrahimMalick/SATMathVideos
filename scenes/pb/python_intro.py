@@ -69,7 +69,7 @@ from brand import (
 from components.aws import headline
 from components.database import cross, tick
 from components.editorial import columns, fit, numbered, prose
-from components.os_shape import grid
+from components.os_shape import align_baselines, grid
 from components.python import RunBox, ValueBox, prompt
 from components.software import CodeBlock
 from components.syllabus_map import TopicStrip
@@ -1407,13 +1407,17 @@ class PythonIntro(SATScene):
         words = VGroup(serif("and", TITLE_SIZE, CHARCOAL),
                        serif("or", TITLE_SIZE, CHARCOAL))
         words.arrange(RIGHT, buff=GAP_LG * 2.4, aligned_edge=DOWN)
+        labels = ("wants both", "wants one")
         captions = VGroup()
-        for word, text in zip(words, ("wants both", "wants one")):
+        for word, text in zip(words, labels):
             caption = serif(text, LABEL_SIZE, GREY)
             caption.next_to(words, DOWN, buff=GAP_SM * 0.9)
             caption.move_to([word.get_center()[0],
                              caption.get_center()[1], 0])
             captions.add(caption)
+        # next_to lines up ink tops, and "wants both" has ascenders
+        # where "wants one" has none, so its baseline ends up lower.
+        align_baselines(list(captions), list(labels), LABEL_SIZE)
         return VGroup(words, captions)
 
     # ------------------------------------- 15. order of operations

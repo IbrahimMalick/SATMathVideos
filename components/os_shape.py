@@ -86,6 +86,24 @@ OS_FUNCTIONS = [
 # lines up centres, so "menus" floats above "windows" beside it.
 DESCENDER_CHARS = set("gjpqy,;()[]{}/\\@")
 
+_DESCENTS = {}
+
+
+def _descent(char, size):
+    """How far below the baseline one character reaches, measured.
+
+    They are not all the same depth: in this face a comma drops 0.061
+    units at label size, a p drops 0.098 and a brace 0.180. Treating
+    them all as a p's depth shifts a cell holding a comma up and a cell
+    holding a slash down, which is visible in a table where the cell
+    beside it holds neither.
+    """
+    key = (char, size)
+    if key not in _DESCENTS:
+        _DESCENTS[key] = (serif("x" + char, size).height
+                          - serif("x", size).height)
+    return _DESCENTS[key]
+
 
 def align_baselines(items, tokens, size):
     """Sit a row of words on one line rather than on one centre.
@@ -93,16 +111,36 @@ def align_baselines(items, tokens, size):
     Manim exposes no baseline, but a word's ink bottom IS its baseline
     unless the word contains a descender, and the depth of a descender is
     measurable: the height of "xp" less the height of "x".
+
+    A cell holding nothing but symbols is the exception. A hyphen, a
+    star and an equals sign all float: none of them touches the
+    baseline, so sitting their ink bottoms on it drops them, and a
+    minus sign in an operator table then reads as an underscore under
+    the row. Those cells are centred on the x-height band instead,
+    which is where a typesetter puts a lone operator.
     """
-    drop = serif("xp", size).height - serif("x", size).height
+    x_height = serif("x", size).height
+
+    def floats(token):
+        return token.strip() != "" and not any(c.isalnum() for c in token)
 
     def baseline(item, token):
-        return item.get_bottom()[1] + (
-            drop if set(token) & DESCENDER_CHARS else 0.0)
+        depths = [_descent(c, size) for c in set(token) & DESCENDER_CHARS]
+        return item.get_bottom()[1] + (max(depths) if depths else 0.0)
 
-    anchor = baseline(items[0], tokens[0])
+    anchor = None
     for item, token in zip(items, tokens):
-        item.shift(UP * (anchor - baseline(item, token)))
+        if not floats(token):
+            anchor = baseline(item, token)
+            break
+    if anchor is None:                      # a row of symbols and nothing else
+        anchor = baseline(items[0], tokens[0])
+
+    for item, token in zip(items, tokens):
+        if floats(token):
+            item.shift(UP * (anchor + x_height / 2 - item.get_center()[1]))
+        else:
+            item.shift(UP * (anchor - baseline(item, token)))
     return items
 
 
