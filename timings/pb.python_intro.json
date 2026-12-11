@@ -1,0 +1,1281 @@
+{
+  "scene": "pb.python_intro",
+  "duration": 1468.29,
+  "beats": [
+    {
+      "name": "open",
+      "start": 0.5,
+      "end": 3.38
+    },
+    {
+      "name": "chapter",
+      "start": 3.38,
+      "end": 9.5
+    },
+    {
+      "name": "title",
+      "start": 9.5,
+      "end": 12.1
+    },
+    {
+      "name": "promise",
+      "start": 12.1,
+      "end": 25.8
+    },
+    {
+      "name": "not_copy",
+      "start": 25.8,
+      "end": 37.08
+    },
+    {
+      "name": "dont_take_lightly",
+      "start": 37.08,
+      "end": 39.66
+    },
+    {
+      "name": "pairing",
+      "start": 39.66,
+      "end": 51.22
+    },
+    {
+      "name": "clear_today",
+      "start": 51.22,
+      "end": 54.12
+    },
+    {
+      "name": "agenda_open",
+      "start": 54.12,
+      "end": 56.26
+    },
+    {
+      "name": "not_a_snake",
+      "start": 56.26,
+      "end": 61.38
+    },
+    {
+      "name": "agenda_syntax",
+      "start": 61.38,
+      "end": 63.94
+    },
+    {
+      "name": "agenda_comments",
+      "start": 63.94,
+      "end": 65.3
+    },
+    {
+      "name": "agenda_variables",
+      "start": 65.3,
+      "end": 66.94
+    },
+    {
+      "name": "agenda_types",
+      "start": 66.94,
+      "end": 68.98
+    },
+    {
+      "name": "agenda_operators",
+      "start": 68.98,
+      "end": 80.44
+    },
+    {
+      "name": "mcq_and_short",
+      "start": 80.44,
+      "end": 87.82
+    },
+    {
+      "name": "lets_start",
+      "start": 87.82,
+      "end": 90.94
+    },
+    {
+      "name": "what_is",
+      "start": 90.94,
+      "end": 94.88
+    },
+    {
+      "name": "high_level",
+      "start": 94.88,
+      "end": 99.26
+    },
+    {
+      "name": "not_advanced",
+      "start": 99.26,
+      "end": 104.54
+    },
+    {
+      "name": "easy_to_read",
+      "start": 104.54,
+      "end": 114.22
+    },
+    {
+      "name": "print_hello",
+      "start": 114.22,
+      "end": 117.06
+    },
+    {
+      "name": "you_can_guess",
+      "start": 117.06,
+      "end": 124.12
+    },
+    {
+      "name": "on_the_screen",
+      "start": 124.12,
+      "end": 127.14
+    },
+    {
+      "name": "the_strength",
+      "start": 127.14,
+      "end": 131.14
+    },
+    {
+      "name": "three_words",
+      "start": 131.14,
+      "end": 136.72
+    },
+    {
+      "name": "used_in",
+      "start": 136.72,
+      "end": 149.72
+    },
+    {
+      "name": "this_class",
+      "start": 149.72,
+      "end": 166.1
+    },
+    {
+      "name": "foundation",
+      "start": 166.1,
+      "end": 171.04
+    },
+    {
+      "name": "env_open",
+      "start": 171.04,
+      "end": 175.22
+    },
+    {
+      "name": "write_somewhere",
+      "start": 175.22,
+      "end": 177.46
+    },
+    {
+      "name": "not_a_notebook",
+      "start": 177.46,
+      "end": 179.5
+    },
+    {
+      "name": "different_envs",
+      "start": 179.5,
+      "end": 184.86
+    },
+    {
+      "name": "textbook",
+      "start": 184.86,
+      "end": 189.02
+    },
+    {
+      "name": "idle",
+      "start": 189.02,
+      "end": 194.38
+    },
+    {
+      "name": "after_install",
+      "start": 194.38,
+      "end": 204.66
+    },
+    {
+      "name": "print_pakistan",
+      "start": 204.66,
+      "end": 213.62
+    },
+    {
+      "name": "see_it_run",
+      "start": 213.62,
+      "end": 218.6
+    },
+    {
+      "name": "vs_code",
+      "start": 218.6,
+      "end": 223.48
+    },
+    {
+      "name": "for_the_exam",
+      "start": 223.48,
+      "end": 229.88
+    },
+    {
+      "name": "write_and_run",
+      "start": 229.88,
+      "end": 244.44
+    },
+    {
+      "name": "interpreted_open",
+      "start": 244.44,
+      "end": 255.4
+    },
+    {
+      "name": "generally",
+      "start": 255.4,
+      "end": 259.04
+    },
+    {
+      "name": "executes",
+      "start": 259.04,
+      "end": 264.28
+    },
+    {
+      "name": "compiler",
+      "start": 264.28,
+      "end": 278.7
+    },
+    {
+      "name": "interprets",
+      "start": 278.7,
+      "end": 288.94
+    },
+    {
+      "name": "exam_asks",
+      "start": 288.94,
+      "end": 293.8
+    },
+    {
+      "name": "interpreter_def",
+      "start": 293.8,
+      "end": 305.46
+    },
+    {
+      "name": "syntax_open",
+      "start": 305.46,
+      "end": 311.74
+    },
+    {
+      "name": "grammar",
+      "start": 311.74,
+      "end": 314.68
+    },
+    {
+      "name": "english_right",
+      "start": 314.68,
+      "end": 320.04
+    },
+    {
+      "name": "english_wrong",
+      "start": 320.04,
+      "end": 325.08
+    },
+    {
+      "name": "rules_too",
+      "start": 325.08,
+      "end": 329.66
+    },
+    {
+      "name": "print_correct",
+      "start": 329.66,
+      "end": 332.64
+    },
+    {
+      "name": "bracket_missing",
+      "start": 332.64,
+      "end": 344.5
+    },
+    {
+      "name": "syntax_error",
+      "start": 344.5,
+      "end": 349.42
+    },
+    {
+      "name": "syntax_def",
+      "start": 349.42,
+      "end": 362.77
+    },
+    {
+      "name": "case_open",
+      "start": 362.77,
+      "end": 368.75
+    },
+    {
+      "name": "name_and_name",
+      "start": 368.75,
+      "end": 376.83
+    },
+    {
+      "name": "they_differ",
+      "start": 376.83,
+      "end": 383.89
+    },
+    {
+      "name": "print_capital",
+      "start": 383.89,
+      "end": 401.19
+    },
+    {
+      "name": "comment_open",
+      "start": 401.19,
+      "end": 408.99
+    },
+    {
+      "name": "hash_sign",
+      "start": 408.99,
+      "end": 417.05
+    },
+    {
+      "name": "comment_example",
+      "start": 417.05,
+      "end": 419.89
+    },
+    {
+      "name": "a_note",
+      "start": 419.89,
+      "end": 436.85
+    },
+    {
+      "name": "not_executed",
+      "start": 436.85,
+      "end": 446.21
+    },
+    {
+      "name": "why_comment",
+      "start": 446.21,
+      "end": 448.49
+    },
+    {
+      "name": "easier",
+      "start": 448.49,
+      "end": 458.43
+    },
+    {
+      "name": "comment_def",
+      "start": 458.43,
+      "end": 467.47
+    },
+    {
+      "name": "var_open",
+      "start": 467.47,
+      "end": 469.57
+    },
+    {
+      "name": "fundamental",
+      "start": 469.57,
+      "end": 472.97
+    },
+    {
+      "name": "a_box",
+      "start": 472.97,
+      "end": 475.03
+    },
+    {
+      "name": "a_label",
+      "start": 475.03,
+      "end": 484.11
+    },
+    {
+      "name": "storage_location",
+      "start": 484.11,
+      "end": 490.41
+    },
+    {
+      "name": "marks_85",
+      "start": 490.41,
+      "end": 495.27
+    },
+    {
+      "name": "associated",
+      "start": 495.27,
+      "end": 501.41
+    },
+    {
+      "name": "print_marks",
+      "start": 501.41,
+      "end": 506.75
+    },
+    {
+      "name": "can_change",
+      "start": 506.75,
+      "end": 508.81
+    },
+    {
+      "name": "look_at_the_name",
+      "start": 508.81,
+      "end": 520.99
+    },
+    {
+      "name": "marks_95",
+      "start": 520.99,
+      "end": 527.53
+    },
+    {
+      "name": "both_outputs",
+      "start": 527.53,
+      "end": 536.31
+    },
+    {
+      "name": "value_changed",
+      "start": 536.31,
+      "end": 545.61
+    },
+    {
+      "name": "naming_open",
+      "start": 545.61,
+      "end": 553.91
+    },
+    {
+      "name": "good_age",
+      "start": 553.91,
+      "end": 557.21
+    },
+    {
+      "name": "good_student",
+      "start": 557.21,
+      "end": 562.41
+    },
+    {
+      "name": "good_total",
+      "start": 562.41,
+      "end": 564.61
+    },
+    {
+      "name": "bad_digit",
+      "start": 564.61,
+      "end": 571.55
+    },
+    {
+      "name": "no_digits",
+      "start": 571.55,
+      "end": 576.17
+    },
+    {
+      "name": "space_problem",
+      "start": 576.17,
+      "end": 582.19
+    },
+    {
+      "name": "use_underscore",
+      "start": 582.19,
+      "end": 588.93
+    },
+    {
+      "name": "meaningful",
+      "start": 588.93,
+      "end": 592.49
+    },
+    {
+      "name": "x_450",
+      "start": 592.49,
+      "end": 596.55
+    },
+    {
+      "name": "meaning_unclear",
+      "start": 596.55,
+      "end": 599.49
+    },
+    {
+      "name": "total_marks_450",
+      "start": 599.49,
+      "end": 607.29
+    },
+    {
+      "name": "read_it_later",
+      "start": 607.29,
+      "end": 611.63
+    },
+    {
+      "name": "types_open",
+      "start": 611.63,
+      "end": 615.03
+    },
+    {
+      "name": "four_basic",
+      "start": 615.03,
+      "end": 621.77
+    },
+    {
+      "name": "integer",
+      "start": 621.77,
+      "end": 625.31
+    },
+    {
+      "name": "int_age",
+      "start": 625.31,
+      "end": 630.51
+    },
+    {
+      "name": "int_more",
+      "start": 630.51,
+      "end": 636.89
+    },
+    {
+      "name": "float_open",
+      "start": 636.89,
+      "end": 639.07
+    },
+    {
+      "name": "decimals",
+      "start": 639.07,
+      "end": 641.27
+    },
+    {
+      "name": "temperature",
+      "start": 641.27,
+      "end": 647.43
+    },
+    {
+      "name": "float_example",
+      "start": 647.43,
+      "end": 652.27
+    },
+    {
+      "name": "string_open",
+      "start": 652.27,
+      "end": 653.59
+    },
+    {
+      "name": "string_is_text",
+      "start": 653.59,
+      "end": 656.81
+    },
+    {
+      "name": "in_quotes",
+      "start": 656.81,
+      "end": 659.99
+    },
+    {
+      "name": "city_name",
+      "start": 659.99,
+      "end": 664.35
+    },
+    {
+      "name": "boolean_open",
+      "start": 664.35,
+      "end": 668.87
+    },
+    {
+      "name": "true_false",
+      "start": 668.87,
+      "end": 670.65
+    },
+    {
+      "name": "passed_true",
+      "start": 670.65,
+      "end": 673.75
+    },
+    {
+      "name": "quiz_open",
+      "start": 673.75,
+      "end": 675.13
+    },
+    {
+      "name": "quiz_age",
+      "start": 675.13,
+      "end": 677.25
+    },
+    {
+      "name": "quiz_price",
+      "start": 677.25,
+      "end": 681.05
+    },
+    {
+      "name": "quiz_float",
+      "start": 681.05,
+      "end": 683.01
+    },
+    {
+      "name": "quiz_name",
+      "start": 683.01,
+      "end": 694.61
+    },
+    {
+      "name": "quiz_boolean",
+      "start": 694.61,
+      "end": 698.19
+    },
+    {
+      "name": "print_open",
+      "start": 698.19,
+      "end": 701.81
+    },
+    {
+      "name": "display_it",
+      "start": 701.81,
+      "end": 709.59
+    },
+    {
+      "name": "print_hello_again",
+      "start": 709.59,
+      "end": 713.05
+    },
+    {
+      "name": "print_a_variable",
+      "start": 713.05,
+      "end": 719.47
+    },
+    {
+      "name": "name_prints_ali",
+      "start": 719.47,
+      "end": 722.55
+    },
+    {
+      "name": "multiple_things",
+      "start": 722.55,
+      "end": 726.71
+    },
+    {
+      "name": "name_and_age",
+      "start": 726.71,
+      "end": 730.99
+    },
+    {
+      "name": "prints_ali_15",
+      "start": 730.99,
+      "end": 739.23
+    },
+    {
+      "name": "quotes_matter",
+      "start": 739.23,
+      "end": 748.3
+    },
+    {
+      "name": "not_the_same",
+      "start": 748.3,
+      "end": 751.02
+    },
+    {
+      "name": "literally",
+      "start": 751.02,
+      "end": 774.15
+    },
+    {
+      "name": "second_prints_value",
+      "start": 774.15,
+      "end": 778.33
+    },
+    {
+      "name": "input_open",
+      "start": 778.33,
+      "end": 782.01
+    },
+    {
+      "name": "values_inside",
+      "start": 782.01,
+      "end": 786.67
+    },
+    {
+      "name": "from_the_user",
+      "start": 786.67,
+      "end": 796.97
+    },
+    {
+      "name": "input_name",
+      "start": 796.97,
+      "end": 802.73
+    },
+    {
+      "name": "user_types",
+      "start": 802.73,
+      "end": 805.11
+    },
+    {
+      "name": "now_stored",
+      "start": 805.11,
+      "end": 809.65
+    },
+    {
+      "name": "print_gives_it_back",
+      "start": 809.65,
+      "end": 814.75
+    },
+    {
+      "name": "exam_concept",
+      "start": 814.75,
+      "end": 817.81
+    },
+    {
+      "name": "returns_string",
+      "start": 817.81,
+      "end": 825.67
+    },
+    {
+      "name": "age_input",
+      "start": 825.67,
+      "end": 830.91
+    },
+    {
+      "name": "treated_as_text",
+      "start": 830.91,
+      "end": 838.43
+    },
+    {
+      "name": "need_conversion",
+      "start": 838.43,
+      "end": 844.05
+    },
+    {
+      "name": "int_input",
+      "start": 844.05,
+      "end": 850.67
+    },
+    {
+      "name": "now_converted",
+      "start": 850.67,
+      "end": 863.25
+    },
+    {
+      "name": "arith_open",
+      "start": 863.25,
+      "end": 868.92
+    },
+    {
+      "name": "four_ops",
+      "start": 868.92,
+      "end": 877.26
+    },
+    {
+      "name": "plus",
+      "start": 877.26,
+      "end": 881.22
+    },
+    {
+      "name": "minus",
+      "start": 881.22,
+      "end": 884.46
+    },
+    {
+      "name": "times",
+      "start": 884.46,
+      "end": 889.86
+    },
+    {
+      "name": "divide",
+      "start": 889.86,
+      "end": 892.36
+    },
+    {
+      "name": "often_confused",
+      "start": 892.36,
+      "end": 897.58
+    },
+    {
+      "name": "floor_open",
+      "start": 897.58,
+      "end": 901.02
+    },
+    {
+      "name": "floor_example",
+      "start": 901.02,
+      "end": 906.56
+    },
+    {
+      "name": "floor_answer",
+      "start": 906.56,
+      "end": 908.0
+    },
+    {
+      "name": "normal_division",
+      "start": 908.0,
+      "end": 909.82
+    },
+    {
+      "name": "three_point_three",
+      "start": 909.82,
+      "end": 917.62
+    },
+    {
+      "name": "floor_gives_three",
+      "start": 917.62,
+      "end": 924.6
+    },
+    {
+      "name": "model_paper",
+      "start": 924.6,
+      "end": 930.74
+    },
+    {
+      "name": "modulus_open",
+      "start": 930.74,
+      "end": 936.24
+    },
+    {
+      "name": "mod_example",
+      "start": 936.24,
+      "end": 940.54
+    },
+    {
+      "name": "remainder_one",
+      "start": 940.54,
+      "end": 955.76
+    },
+    {
+      "name": "exponent_open",
+      "start": 955.76,
+      "end": 961.12
+    },
+    {
+      "name": "two_cubed",
+      "start": 961.12,
+      "end": 965.94
+    },
+    {
+      "name": "output_eight",
+      "start": 965.94,
+      "end": 969.08
+    },
+    {
+      "name": "mcq_question",
+      "start": 969.08,
+      "end": 971.94
+    },
+    {
+      "name": "which_operator",
+      "start": 971.94,
+      "end": 977.18
+    },
+    {
+      "name": "answer_stars",
+      "start": 977.18,
+      "end": 980.16
+    },
+    {
+      "name": "papers_test_it",
+      "start": 980.16,
+      "end": 986.5
+    },
+    {
+      "name": "rel_open",
+      "start": 986.5,
+      "end": 989.7
+    },
+    {
+      "name": "compare_two",
+      "start": 989.7,
+      "end": 993.8
+    },
+    {
+      "name": "true_or_false",
+      "start": 993.8,
+      "end": 996.82
+    },
+    {
+      "name": "five_gt_three",
+      "start": 996.82,
+      "end": 1002.06
+    },
+    {
+      "name": "result_true",
+      "start": 1002.06,
+      "end": 1006.12
+    },
+    {
+      "name": "six_operators",
+      "start": 1006.12,
+      "end": 1016.92
+    },
+    {
+      "name": "eq_vs_eqeq",
+      "start": 1016.92,
+      "end": 1019.68
+    },
+    {
+      "name": "eq_assigns",
+      "start": 1019.68,
+      "end": 1024.44
+    },
+    {
+      "name": "eqeq_compares",
+      "start": 1024.44,
+      "end": 1027.06
+    },
+    {
+      "name": "age_eqeq_15",
+      "start": 1027.06,
+      "end": 1029.92
+    },
+    {
+      "name": "it_asks",
+      "start": 1029.92,
+      "end": 1034.08
+    },
+    {
+      "name": "is_this_person",
+      "start": 1034.08,
+      "end": 1036.84
+    },
+    {
+      "name": "assign_open",
+      "start": 1036.84,
+      "end": 1041.06
+    },
+    {
+      "name": "x_is_five",
+      "start": 1041.06,
+      "end": 1043.0
+    },
+    {
+      "name": "x_plus_two",
+      "start": 1043.0,
+      "end": 1047.28
+    },
+    {
+      "name": "x_becomes_seven",
+      "start": 1047.28,
+      "end": 1051.52
+    },
+    {
+      "name": "shorten_it",
+      "start": 1051.52,
+      "end": 1057.66
+    },
+    {
+      "name": "same_idea",
+      "start": 1057.66,
+      "end": 1059.66
+    },
+    {
+      "name": "other_examples",
+      "start": 1059.66,
+      "end": 1068.72
+    },
+    {
+      "name": "mcq_plus_equal",
+      "start": 1068.72,
+      "end": 1076.17
+    },
+    {
+      "name": "adds_and_assigns",
+      "start": 1076.17,
+      "end": 1084.34
+    },
+    {
+      "name": "logic_open",
+      "start": 1084.34,
+      "end": 1086.92
+    },
+    {
+      "name": "three_logical",
+      "start": 1086.92,
+      "end": 1091.86
+    },
+    {
+      "name": "and_needs_both",
+      "start": 1091.86,
+      "end": 1094.76
+    },
+    {
+      "name": "and_true",
+      "start": 1094.76,
+      "end": 1101.28
+    },
+    {
+      "name": "and_false",
+      "start": 1101.28,
+      "end": 1107.88
+    },
+    {
+      "name": "will_be_false",
+      "start": 1107.88,
+      "end": 1109.9
+    },
+    {
+      "name": "and_rule",
+      "start": 1109.9,
+      "end": 1115.58
+    },
+    {
+      "name": "or_needs_one",
+      "start": 1115.58,
+      "end": 1120.04
+    },
+    {
+      "name": "or_example",
+      "start": 1120.04,
+      "end": 1126.0
+    },
+    {
+      "name": "or_true",
+      "start": 1126.0,
+      "end": 1151.89
+    },
+    {
+      "name": "prec_open",
+      "start": 1151.89,
+      "end": 1157.23
+    },
+    {
+      "name": "two_plus_three",
+      "start": 1157.23,
+      "end": 1160.21
+    },
+    {
+      "name": "not_twenty",
+      "start": 1160.21,
+      "end": 1164.17
+    },
+    {
+      "name": "times_first",
+      "start": 1164.17,
+      "end": 1171.17
+    },
+    {
+      "name": "then_add",
+      "start": 1171.17,
+      "end": 1173.85
+    },
+    {
+      "name": "fourteen",
+      "start": 1173.85,
+      "end": 1175.91
+    },
+    {
+      "name": "brackets_control",
+      "start": 1175.91,
+      "end": 1180.41
+    },
+    {
+      "name": "brackets_first",
+      "start": 1180.41,
+      "end": 1185.51
+    },
+    {
+      "name": "now_twenty",
+      "start": 1185.51,
+      "end": 1191.05
+    },
+    {
+      "name": "high_priority",
+      "start": 1191.05,
+      "end": 1201.03
+    },
+    {
+      "name": "power_higher",
+      "start": 1201.03,
+      "end": 1208.33
+    },
+    {
+      "name": "best_habit",
+      "start": 1208.33,
+      "end": 1210.91
+    },
+    {
+      "name": "use_brackets",
+      "start": 1210.91,
+      "end": 1215.29
+    },
+    {
+      "name": "readable_code",
+      "start": 1215.29,
+      "end": 1220.19
+    },
+    {
+      "name": "program_open",
+      "start": 1220.19,
+      "end": 1223.53
+    },
+    {
+      "name": "line_name",
+      "start": 1223.53,
+      "end": 1228.49
+    },
+    {
+      "name": "line_marks",
+      "start": 1228.49,
+      "end": 1238.05
+    },
+    {
+      "name": "line_total",
+      "start": 1238.05,
+      "end": 1240.91
+    },
+    {
+      "name": "line_print",
+      "start": 1240.91,
+      "end": 1246.77
+    },
+    {
+      "name": "walk_name",
+      "start": 1246.77,
+      "end": 1250.93
+    },
+    {
+      "name": "walk_convert",
+      "start": 1250.93,
+      "end": 1257.91
+    },
+    {
+      "name": "walk_total",
+      "start": 1257.91,
+      "end": 1263.77
+    },
+    {
+      "name": "walk_print",
+      "start": 1263.77,
+      "end": 1266.65
+    },
+    {
+      "name": "ipo",
+      "start": 1266.65,
+      "end": 1270.33
+    },
+    {
+      "name": "ipo_input",
+      "start": 1270.33,
+      "end": 1280.29
+    },
+    {
+      "name": "exam_open",
+      "start": 1280.29,
+      "end": 1291.83
+    },
+    {
+      "name": "q1_answer",
+      "start": 1291.83,
+      "end": 1298.33
+    },
+    {
+      "name": "q2_syntax",
+      "start": 1298.33,
+      "end": 1308.43
+    },
+    {
+      "name": "q3_variable",
+      "start": 1308.43,
+      "end": 1320.39
+    },
+    {
+      "name": "q4_input",
+      "start": 1320.39,
+      "end": 1324.59
+    },
+    {
+      "name": "q4_answer",
+      "start": 1324.59,
+      "end": 1328.33
+    },
+    {
+      "name": "q5_equals",
+      "start": 1328.33,
+      "end": 1331.39
+    },
+    {
+      "name": "q5_answer",
+      "start": 1331.39,
+      "end": 1341.05
+    },
+    {
+      "name": "q6_floor",
+      "start": 1341.05,
+      "end": 1349.81
+    },
+    {
+      "name": "q6_answer",
+      "start": 1349.81,
+      "end": 1352.01
+    },
+    {
+      "name": "q7_modulus",
+      "start": 1352.01,
+      "end": 1362.45
+    },
+    {
+      "name": "q8_power",
+      "start": 1362.45,
+      "end": 1367.35
+    },
+    {
+      "name": "q8_answer",
+      "start": 1367.35,
+      "end": 1371.07
+    },
+    {
+      "name": "q9_logic",
+      "start": 1371.07,
+      "end": 1377.43
+    },
+    {
+      "name": "q9_first",
+      "start": 1377.43,
+      "end": 1380.79
+    },
+    {
+      "name": "q9_second",
+      "start": 1380.79,
+      "end": 1384.33
+    },
+    {
+      "name": "q9_answer",
+      "start": 1384.33,
+      "end": 1388.95
+    },
+    {
+      "name": "recap_open",
+      "start": 1388.95,
+      "end": 1395.55
+    },
+    {
+      "name": "recap_python",
+      "start": 1395.55,
+      "end": 1399.45
+    },
+    {
+      "name": "recap_syntax",
+      "start": 1399.45,
+      "end": 1402.37
+    },
+    {
+      "name": "recap_variable",
+      "start": 1402.37,
+      "end": 1405.99
+    },
+    {
+      "name": "recap_types",
+      "start": 1405.99,
+      "end": 1418.85
+    },
+    {
+      "name": "recap_input",
+      "start": 1418.85,
+      "end": 1422.51
+    },
+    {
+      "name": "recap_output",
+      "start": 1422.51,
+      "end": 1426.33
+    },
+    {
+      "name": "recap_operators",
+      "start": 1426.33,
+      "end": 1431.65
+    },
+    {
+      "name": "must_practise",
+      "start": 1431.65,
+      "end": 1437.05
+    },
+    {
+      "name": "run_it_yourself",
+      "start": 1437.05,
+      "end": 1440.29
+    },
+    {
+      "name": "not_scared",
+      "start": 1440.29,
+      "end": 1443.15
+    },
+    {
+      "name": "instructing",
+      "start": 1443.15,
+      "end": 1447.13
+    },
+    {
+      "name": "next_chapter",
+      "start": 1447.13,
+      "end": 1450.13
+    },
+    {
+      "name": "control_structures",
+      "start": 1450.13,
+      "end": 1461.95
+    },
+    {
+      "name": "homework",
+      "start": 1461.95,
+      "end": 1468.29
+    }
+  ]
+}
