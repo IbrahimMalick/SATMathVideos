@@ -1,0 +1,941 @@
+{
+  "scene": "cs.boolean_logic",
+  "duration": 1037.41,
+  "beats": [
+    {
+      "name": "open",
+      "start": 0.5,
+      "end": 7.0
+    },
+    {
+      "name": "about",
+      "start": 7.0,
+      "end": 14.36
+    },
+    {
+      "name": "youll_learn",
+      "start": 14.36,
+      "end": 20.4
+    },
+    {
+      "name": "evaluate",
+      "start": 20.4,
+      "end": 27.7
+    },
+    {
+      "name": "key_accuracy",
+      "start": 27.7,
+      "end": 32.74
+    },
+    {
+      "name": "dont_guess",
+      "start": 32.74,
+      "end": 36.8
+    },
+    {
+      "name": "biggest_mistake",
+      "start": 36.8,
+      "end": 47.94
+    },
+    {
+      "name": "two_states",
+      "start": 47.94,
+      "end": 51.34
+    },
+    {
+      "name": "zero_one",
+      "start": 51.34,
+      "end": 55.28
+    },
+    {
+      "name": "gate_applies",
+      "start": 55.28,
+      "end": 62.16
+    },
+    {
+      "name": "not_one_input",
+      "start": 62.16,
+      "end": 65.92
+    },
+    {
+      "name": "others_two",
+      "start": 65.92,
+      "end": 69.34
+    },
+    {
+      "name": "bubble",
+      "start": 69.34,
+      "end": 77.36
+    },
+    {
+      "name": "applies_not",
+      "start": 77.36,
+      "end": 81.86
+    },
+    {
+      "name": "nand_is",
+      "start": 81.86,
+      "end": 86.2
+    },
+    {
+      "name": "nor_is",
+      "start": 86.2,
+      "end": 90.56
+    },
+    {
+      "name": "xor_is",
+      "start": 90.56,
+      "end": 94.12
+    },
+    {
+      "name": "different",
+      "start": 94.12,
+      "end": 108.28
+    },
+    {
+      "name": "define_each",
+      "start": 108.28,
+      "end": 111.92
+    },
+    {
+      "name": "not_reverses",
+      "start": 111.92,
+      "end": 115.98
+    },
+    {
+      "name": "not_zero_one",
+      "start": 115.98,
+      "end": 119.38
+    },
+    {
+      "name": "not_one_zero",
+      "start": 119.38,
+      "end": 122.6
+    },
+    {
+      "name": "and_gate",
+      "start": 122.6,
+      "end": 128.92
+    },
+    {
+      "name": "all_conditions",
+      "start": 128.92,
+      "end": 133.98
+    },
+    {
+      "name": "or_gate",
+      "start": 133.98,
+      "end": 140.98
+    },
+    {
+      "name": "or_both_zero",
+      "start": 140.98,
+      "end": 144.94
+    },
+    {
+      "name": "nand_gate",
+      "start": 144.94,
+      "end": 146.76
+    },
+    {
+      "name": "nand_opposite",
+      "start": 146.76,
+      "end": 150.94
+    },
+    {
+      "name": "nand_zero",
+      "start": 150.94,
+      "end": 154.46
+    },
+    {
+      "name": "nor_gate",
+      "start": 154.46,
+      "end": 160.98
+    },
+    {
+      "name": "nor_one",
+      "start": 160.98,
+      "end": 168.16
+    },
+    {
+      "name": "xor_gate",
+      "start": 168.16,
+      "end": 175.58
+    },
+    {
+      "name": "exactly_one",
+      "start": 175.58,
+      "end": 181.26
+    },
+    {
+      "name": "same_zero",
+      "start": 181.26,
+      "end": 188.62
+    },
+    {
+      "name": "pause_it",
+      "start": 188.62,
+      "end": 194.84
+    },
+    {
+      "name": "truth_open",
+      "start": 194.84,
+      "end": 197.38
+    },
+    {
+      "name": "lists_every",
+      "start": 197.38,
+      "end": 206.08
+    },
+    {
+      "name": "four_conditions",
+      "start": 206.08,
+      "end": 210.24
+    },
+    {
+      "name": "four_rows",
+      "start": 210.24,
+      "end": 218.02
+    },
+    {
+      "name": "eight",
+      "start": 218.02,
+      "end": 223.32
+    },
+    {
+      "name": "counting_order",
+      "start": 223.32,
+      "end": 229.1
+    },
+    {
+      "name": "rows_spoken",
+      "start": 229.1,
+      "end": 234.6
+    },
+    {
+      "name": "rows_more",
+      "start": 234.6,
+      "end": 243.06
+    },
+    {
+      "name": "common_mistake",
+      "start": 243.06,
+      "end": 247.82
+    },
+    {
+      "name": "use_order",
+      "start": 247.82,
+      "end": 251.44
+    },
+    {
+      "name": "compare_open",
+      "start": 251.44,
+      "end": 257.28
+    },
+    {
+      "name": "zero_one_both",
+      "start": 257.28,
+      "end": 263.28
+    },
+    {
+      "name": "one_zero_both",
+      "start": 263.28,
+      "end": 268.14
+    },
+    {
+      "name": "both_one_or",
+      "start": 268.14,
+      "end": 276.34
+    },
+    {
+      "name": "xor_zero",
+      "start": 276.34,
+      "end": 280.58
+    },
+    {
+      "name": "do_you_get",
+      "start": 280.58,
+      "end": 282.68
+    },
+    {
+      "name": "repeat_one_zero",
+      "start": 282.68,
+      "end": 290.2
+    },
+    {
+      "name": "repeat_both",
+      "start": 290.2,
+      "end": 297.66
+    },
+    {
+      "name": "repeat_xor",
+      "start": 297.66,
+      "end": 302.52
+    },
+    {
+      "name": "remember_or",
+      "start": 302.52,
+      "end": 307.36
+    },
+    {
+      "name": "remember_xor",
+      "start": 307.36,
+      "end": 311.83
+    },
+    {
+      "name": "with_two",
+      "start": 311.83,
+      "end": 321.17
+    },
+    {
+      "name": "expr_open",
+      "start": 321.17,
+      "end": 326.39
+    },
+    {
+      "name": "brackets_show",
+      "start": 326.39,
+      "end": 329.65
+    },
+    {
+      "name": "example_expr",
+      "start": 329.65,
+      "end": 334.63
+    },
+    {
+      "name": "written_with",
+      "start": 334.63,
+      "end": 340.97
+    },
+    {
+      "name": "evaluated_first",
+      "start": 340.97,
+      "end": 346.55
+    },
+    {
+      "name": "another_expr",
+      "start": 346.55,
+      "end": 351.79
+    },
+    {
+      "name": "inverted",
+      "start": 351.79,
+      "end": 360.21
+    },
+    {
+      "name": "always_pay",
+      "start": 360.21,
+      "end": 362.77
+    },
+    {
+      "name": "define_order",
+      "start": 362.77,
+      "end": 367.01
+    },
+    {
+      "name": "walk_through",
+      "start": 367.01,
+      "end": 369.61
+    },
+    {
+      "name": "suppose_x",
+      "start": 369.61,
+      "end": 374.27
+    },
+    {
+      "name": "the_expression",
+      "start": 374.27,
+      "end": 383.67
+    },
+    {
+      "name": "now_use",
+      "start": 383.67,
+      "end": 390.29
+    },
+    {
+      "name": "first_or",
+      "start": 390.29,
+      "end": 396.45
+    },
+    {
+      "name": "next_not",
+      "start": 396.45,
+      "end": 402.49
+    },
+    {
+      "name": "finally_and",
+      "start": 402.49,
+      "end": 408.93
+    },
+    {
+      "name": "therefore_x",
+      "start": 408.93,
+      "end": 411.79
+    },
+    {
+      "name": "not_jump",
+      "start": 411.79,
+      "end": 414.41
+    },
+    {
+      "name": "each_part",
+      "start": 414.41,
+      "end": 425.27
+    },
+    {
+      "name": "lose_marks",
+      "start": 425.27,
+      "end": 434.31
+    },
+    {
+      "name": "circuits_open",
+      "start": 434.31,
+      "end": 436.93
+    },
+    {
+      "name": "start_inputs",
+      "start": 436.93,
+      "end": 439.23
+    },
+    {
+      "name": "first_gate",
+      "start": 439.23,
+      "end": 441.59
+    },
+    {
+      "name": "treat_output",
+      "start": 441.59,
+      "end": 446.01
+    },
+    {
+      "name": "continue_until",
+      "start": 446.01,
+      "end": 449.21
+    },
+    {
+      "name": "intermediate_col",
+      "start": 449.21,
+      "end": 457.01
+    },
+    {
+      "name": "name_p",
+      "start": 457.01,
+      "end": 463.59
+    },
+    {
+      "name": "name_q",
+      "start": 463.59,
+      "end": 469.51
+    },
+    {
+      "name": "final_gate",
+      "start": 469.51,
+      "end": 474.17
+    },
+    {
+      "name": "easier_check",
+      "start": 474.17,
+      "end": 480.9
+    },
+    {
+      "name": "table_open",
+      "start": 480.9,
+      "end": 485.56
+    },
+    {
+      "name": "consider_x",
+      "start": 485.56,
+      "end": 490.8
+    },
+    {
+      "name": "eight_rows",
+      "start": 490.8,
+      "end": 495.2
+    },
+    {
+      "name": "columns_abc",
+      "start": 495.2,
+      "end": 499.02
+    },
+    {
+      "name": "column_p",
+      "start": 499.02,
+      "end": 504.34
+    },
+    {
+      "name": "column_q",
+      "start": 504.34,
+      "end": 509.74
+    },
+    {
+      "name": "column_x",
+      "start": 509.74,
+      "end": 516.06
+    },
+    {
+      "name": "first_row",
+      "start": 516.06,
+      "end": 522.18
+    },
+    {
+      "name": "p_zero",
+      "start": 522.18,
+      "end": 526.9
+    },
+    {
+      "name": "q_one",
+      "start": 526.9,
+      "end": 530.42
+    },
+    {
+      "name": "x_one",
+      "start": 530.42,
+      "end": 535.12
+    },
+    {
+      "name": "next_row",
+      "start": 535.12,
+      "end": 539.66
+    },
+    {
+      "name": "p_still",
+      "start": 539.66,
+      "end": 541.98
+    },
+    {
+      "name": "q_zero",
+      "start": 541.98,
+      "end": 545.64
+    },
+    {
+      "name": "x_zero",
+      "start": 545.64,
+      "end": 549.8
+    },
+    {
+      "name": "continue_rows",
+      "start": 549.8,
+      "end": 553.94
+    },
+    {
+      "name": "show_exactly",
+      "start": 553.94,
+      "end": 563.4
+    },
+    {
+      "name": "identify_open",
+      "start": 563.4,
+      "end": 567.68
+    },
+    {
+      "name": "xor_pattern",
+      "start": 567.68,
+      "end": 576.98
+    },
+    {
+      "name": "pattern_tells",
+      "start": 576.98,
+      "end": 582.56
+    },
+    {
+      "name": "and_final_row",
+      "start": 582.56,
+      "end": 592.78
+    },
+    {
+      "name": "or_first_row",
+      "start": 592.78,
+      "end": 599.84
+    },
+    {
+      "name": "nand_nor_invert",
+      "start": 599.84,
+      "end": 610.08
+    },
+    {
+      "name": "compare_defs",
+      "start": 610.08,
+      "end": 616.32
+    },
+    {
+      "name": "translate_open",
+      "start": 616.32,
+      "end": 621.6
+    },
+    {
+      "name": "alarm",
+      "start": 621.6,
+      "end": 627.02
+    },
+    {
+      "name": "or_smoke",
+      "start": 627.02,
+      "end": 630.5
+    },
+    {
+      "name": "define_d",
+      "start": 630.5,
+      "end": 636.9
+    },
+    {
+      "name": "first_condition",
+      "start": 636.9,
+      "end": 642.92
+    },
+    {
+      "name": "d_and_ar",
+      "start": 642.92,
+      "end": 646.96
+    },
+    {
+      "name": "word_or",
+      "start": 646.96,
+      "end": 652.36
+    },
+    {
+      "name": "full_expression",
+      "start": 652.36,
+      "end": 657.36
+    },
+    {
+      "name": "using_brackets",
+      "start": 657.36,
+      "end": 665.36
+    },
+    {
+      "name": "draw_circuit",
+      "start": 665.36,
+      "end": 670.58
+    },
+    {
+      "name": "then_or",
+      "start": 670.58,
+      "end": 676.94
+    },
+    {
+      "name": "alarm_signal",
+      "start": 676.94,
+      "end": 680.16
+    },
+    {
+      "name": "same_order",
+      "start": 680.16,
+      "end": 683.92
+    },
+    {
+      "name": "watch_words",
+      "start": 683.92,
+      "end": 689.04
+    },
+    {
+      "name": "both_and",
+      "start": 689.04,
+      "end": 693.38
+    },
+    {
+      "name": "at_least",
+      "start": 693.38,
+      "end": 696.9
+    },
+    {
+      "name": "not_is_not",
+      "start": 696.9,
+      "end": 701.12
+    },
+    {
+      "name": "exactly_one_xor",
+      "start": 701.12,
+      "end": 708.88
+    },
+    {
+      "name": "forms_one",
+      "start": 708.88,
+      "end": 713.68
+    },
+    {
+      "name": "connected_or",
+      "start": 713.68,
+      "end": 718.2
+    },
+    {
+      "name": "parentheses",
+      "start": 718.2,
+      "end": 728.92
+    },
+    {
+      "name": "dont_rely",
+      "start": 728.92,
+      "end": 732.66
+    },
+    {
+      "name": "convert_open",
+      "start": 732.66,
+      "end": 737.16
+    },
+    {
+      "name": "name_each",
+      "start": 737.16,
+      "end": 740.16
+    },
+    {
+      "name": "a_xor_b",
+      "start": 740.16,
+      "end": 747.5
+    },
+    {
+      "name": "enters_and",
+      "start": 747.5,
+      "end": 751.1
+    },
+    {
+      "name": "full_is",
+      "start": 751.1,
+      "end": 757.36
+    },
+    {
+      "name": "brackets_show_xor",
+      "start": 757.36,
+      "end": 761.58
+    },
+    {
+      "name": "same_circuit_table",
+      "start": 761.58,
+      "end": 769.02
+    },
+    {
+      "name": "then_final",
+      "start": 769.02,
+      "end": 774.32
+    },
+    {
+      "name": "one_at_a_time",
+      "start": 774.32,
+      "end": 776.54
+    },
+    {
+      "name": "with_me",
+      "start": 776.54,
+      "end": 786.33
+    },
+    {
+      "name": "table_to_expr",
+      "start": 786.33,
+      "end": 790.37
+    },
+    {
+      "name": "rows_output_one",
+      "start": 790.37,
+      "end": 793.31
+    },
+    {
+      "name": "may_match",
+      "start": 793.31,
+      "end": 797.45
+    },
+    {
+      "name": "is_and",
+      "start": 797.45,
+      "end": 803.89
+    },
+    {
+      "name": "is_or",
+      "start": 803.89,
+      "end": 808.95
+    },
+    {
+      "name": "is_xor",
+      "start": 808.95,
+      "end": 813.47
+    },
+    {
+      "name": "is_nand",
+      "start": 813.47,
+      "end": 829.51
+    },
+    {
+      "name": "several_circuits",
+      "start": 829.51,
+      "end": 834.01
+    },
+    {
+      "name": "follow_form",
+      "start": 834.01,
+      "end": 837.93
+    },
+    {
+      "name": "asks_expression",
+      "start": 837.93,
+      "end": 840.59
+    },
+    {
+      "name": "asks_circuit",
+      "start": 840.59,
+      "end": 847.04
+    },
+    {
+      "name": "method_open",
+      "start": 847.04,
+      "end": 850.4
+    },
+    {
+      "name": "label_every",
+      "start": 850.4,
+      "end": 855.06
+    },
+    {
+      "name": "write_expression",
+      "start": 855.06,
+      "end": 860.18
+    },
+    {
+      "name": "one_column",
+      "start": 860.18,
+      "end": 866.46
+    },
+    {
+      "name": "list_combinations",
+      "start": 866.46,
+      "end": 870.84
+    },
+    {
+      "name": "calculate_one",
+      "start": 870.84,
+      "end": 877.82
+    },
+    {
+      "name": "check_final",
+      "start": 877.82,
+      "end": 883.22
+    },
+    {
+      "name": "standard_symbols",
+      "start": 883.22,
+      "end": 891.1
+    },
+    {
+      "name": "works_for_all",
+      "start": 891.1,
+      "end": 895.28
+    },
+    {
+      "name": "recap_open",
+      "start": 895.28,
+      "end": 898.18
+    },
+    {
+      "name": "r_values",
+      "start": 898.18,
+      "end": 901.64
+    },
+    {
+      "name": "r_not",
+      "start": 901.64,
+      "end": 904.54
+    },
+    {
+      "name": "r_and",
+      "start": 904.54,
+      "end": 908.72
+    },
+    {
+      "name": "r_or",
+      "start": 908.72,
+      "end": 913.52
+    },
+    {
+      "name": "r_nand_nor",
+      "start": 913.52,
+      "end": 918.74
+    },
+    {
+      "name": "r_xor",
+      "start": 918.74,
+      "end": 925.34
+    },
+    {
+      "name": "r_tables",
+      "start": 925.34,
+      "end": 932.21
+    },
+    {
+      "name": "r_expressions",
+      "start": 932.21,
+      "end": 937.31
+    },
+    {
+      "name": "r_circuits",
+      "start": 937.31,
+      "end": 942.53
+    },
+    {
+      "name": "r_intermediate",
+      "start": 942.53,
+      "end": 949.03
+    },
+    {
+      "name": "exam_open",
+      "start": 949.03,
+      "end": 953.21
+    },
+    {
+      "name": "no_jump",
+      "start": 953.21,
+      "end": 956.65
+    },
+    {
+      "name": "list_all",
+      "start": 956.65,
+      "end": 959.93
+    },
+    {
+      "name": "use_column",
+      "start": 959.93,
+      "end": 962.95
+    },
+    {
+      "name": "check_wording",
+      "start": 962.95,
+      "end": 970.05
+    },
+    {
+      "name": "before_submit",
+      "start": 970.05,
+      "end": 976.11
+    },
+    {
+      "name": "much_easier",
+      "start": 976.11,
+      "end": 984.35
+    },
+    {
+      "name": "workbook",
+      "start": 984.35,
+      "end": 997.29
+    },
+    {
+      "name": "scan_code",
+      "start": 997.29,
+      "end": 1000.05
+    },
+    {
+      "name": "portal",
+      "start": 1000.05,
+      "end": 1013.25
+    },
+    {
+      "name": "guest_paper",
+      "start": 1013.25,
+      "end": 1024.03
+    },
+    {
+      "name": "whatsapp",
+      "start": 1024.03,
+      "end": 1029.39
+    },
+    {
+      "name": "close",
+      "start": 1029.39,
+      "end": 1037.41
+    }
+  ]
+}
