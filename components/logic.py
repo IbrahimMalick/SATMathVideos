@@ -466,9 +466,17 @@ class Circuit(VGroup):
         return label
 
     def tap(self, point, text, color=GREY, above=True):
-        """A name written on a wire, for the P and Q of a worked example."""
+        """A name written on a wire, for the P and Q of a worked example.
+
+        It starts just right of the port and sits above or below the
+        wire. Centred on the port, anything longer than a letter
+        reaches back over the gate it came out of, and a label printed
+        across a figure is the one fault the acceptance checks cannot
+        see.
+        """
         mark = mono(text, self.size, color)
-        mark.move_to(point + np.array([0, (0.3 if above else -0.3), 0]))
+        mark.move_to(point + np.array([mark.width / 2 + GAP_SM * 0.5,
+                                       (0.32 if above else -0.32), 0]))
         self.labels.add(mark)
         return mark
 
