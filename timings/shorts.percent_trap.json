@@ -1,0 +1,86 @@
+{
+  "scene": "shorts.percent_trap",
+  "duration": 87.94,
+  "beats": [
+    {
+      "name": "question",
+      "start": 0.3,
+      "end": 9.82
+    },
+    {
+      "name": "feels",
+      "start": 9.82,
+      "end": 14.46
+    },
+    {
+      "name": "cancel",
+      "start": 14.46,
+      "end": 15.48
+    },
+    {
+      "name": "except",
+      "start": 15.48,
+      "end": 17.72
+    },
+    {
+      "name": "calculate",
+      "start": 17.72,
+      "end": 21.92
+    },
+    {
+      "name": "times_12",
+      "start": 21.92,
+      "end": 28.16
+    },
+    {
+      "name": "decrease",
+      "start": 28.16,
+      "end": 35.48
+    },
+    {
+      "name": "ninety_six",
+      "start": 35.48,
+      "end": 37.84
+    },
+    {
+      "name": "why",
+      "start": 37.84,
+      "end": 43.76
+    },
+    {
+      "name": "remember",
+      "start": 43.76,
+      "end": 51.86
+    },
+    {
+      "name": "base",
+      "start": 51.86,
+      "end": 57.54
+    },
+    {
+      "name": "of_100",
+      "start": 57.54,
+      "end": 64.82
+    },
+    {
+      "name": "of_120",
+      "start": 64.82,
+      "end": 70.56
+    },
+    {
+      "name": "not_reversible",
+      "start": 70.56,
+      "end": 76.88
+    },
+    {
+      "name": "again",
+      "start": 76.88,
+      "end": 82.2
+    },
+    {
+      "name": "mind_frame",
+      "start": 82.2,
+      "end": 87.94
+    }
+  ]
+}
